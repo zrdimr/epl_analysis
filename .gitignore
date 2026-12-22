@@ -1,0 +1,33 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+
+# Generated DB, scratch extracts & video/ETL download caches
+data/*.db
+data/*.db.tmp
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/raw_cache/
+data/video_cache/
+data/extracted_tracking.json
+
+# AI model weights & companion video outputs
+*.pt
+*.onnx
+companion-video/outputs/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.m4v
+*.part
+
+# OS / Editor
+.DS_Store
+Thumbs.db

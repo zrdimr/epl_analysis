@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchIQ 25/26 &amp; 26/27 — Football Tactical Analytics Studio</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+  <meta name="description" content="Analisis sepak bola modern EPL & UCL 2025/26–2026/27 serta bedah menyeluruh Arsenal FC semua kompetisi dengan animasi match replay trackbar 2D dan tabel KPI posisi pemain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+      <div class="brand">
+        <div class="brand-mark" id="brandMarkToggle" title="PitchIQ" aria-hidden="true">PQ</div>
+        <div class="brand-info">
+          <div class="brand-title">PitchIQ <span class="brand-season" id="brandSeason">25/26</span></div>
+          <div class="brand-sub">Tactical Analytics Studio</div>
+        </div>
+        <button class="sidebar-toggle-btn desktop-only" id="btnToggleSidebar" type="button" title="Collapse menu kiri (Ctrl+B)" aria-label="Collapse atau expand menu kiri" aria-expanded="true" aria-controls="sidebar">
+          <svg class="ico-collapse" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><line x1="9" y1="3" x2="9" y2="21"/><path d="m16 15-3-3 3-3"/></svg>
+          <svg class="ico-expand" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><line x1="9" y1="3" x2="9" y2="21"/><path d="m14 9 3 3-3 3"/></svg>
+        </button>
+        <button class="icon-btn mobile-only" id="btnCloseNav" type="button" aria-label="Tutup menu">✕</button>
+      </div>
+
+      <nav class="nav-list" id="mainNav">
+        <div class="nav-group-label">Analisis Utama</div>
+        <a href="#/overview" class="nav-item" data-route="overview" title="Overview Musim">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span class="nav-text" id="navOverviewLabel">Overview Musim</span>
+        </a>
+        <a href="#/arsenal" class="nav-item nav-arsenal" data-route="arsenal" title="Arsenal All-Comps">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="nav-text">Arsenal All-Comps</span>
+          <span class="nav-pill" id="arsenalNavCount">4</span>
+        </a>
+        <a href="#/competitions" class="nav-item" data-route="competitions" title="Klasemen EPL &amp; UCL">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span><span class="nav-text">Klasemen EPL &amp; UCL</span>
+        </a>
+        <a href="#/forensics" class="nav-item" data-route="forensics" title="Gol, Kalah &amp; Waste">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><span class="nav-text">Gol, Kalah &amp; Waste</span>
+        </a>
+
+        <div class="nav-group-label">Interaktif &amp; Skuad</div>
+        <a href="#/replay" class="nav-item" data-route="replay" title="Match Replay 2D">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg></span><span class="nav-text">Match Replay 2D</span>
+        </a>
+        <a href="#/tracker" class="nav-item" data-route="tracker" title="Video ke 2D Tracker">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12h4"/><path d="M18 12h4"/><path d="M12 2v4"/><path d="M12 18v4"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span><span class="nav-text">Video → 2D Tracker</span>
+          <span class="nav-pill" style="background:var(--epl);color:#06090f;">CV</span>
+        </a>
+        <a href="#/players" class="nav-item" data-route="players" title="Pemain &amp; KPI Posisi">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="nav-text">Pemain &amp; KPI Posisi</span>
+        </a>
+        <a href="#/compare" class="nav-item" data-route="compare" title="Bandingkan Pemain">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></span><span class="nav-text">Bandingkan Pemain</span>
+          <span class="nav-pill" id="compareNavCount" hidden>0</span>
+        </a>
+
+        <div class="nav-group-label">Video &amp; Dokumentasi</div>
+        <a href="#/highlights" class="nav-item" data-route="highlights" title="Highlight &amp; Repo Lab">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><span class="nav-text">Highlight &amp; Repo Lab</span>
+        </a>
+        <a href="#/methodology" class="nav-item" data-route="methodology" title="Metodologi &amp; Kamus">
+          <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><span class="nav-text">Metodologi &amp; Kamus</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-dot-row">
+          <span class="status-dot" id="storageDot"></span>
+          <span id="storageLabel">Memuat sumber data…</span>
+        </div>
+        <div class="footer-note">Zero-Build ES Modules · Python FastAPI + SQLite</div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="btnOpenNav" type="button" aria-label="Buka menu">☰</button>
+          <div class="page-breadcrumb">
+            <div class="tabs" id="seasonSwitcher" role="tablist" aria-label="Pilih musim">
+              <button type="button" class="tab-btn active" data-season="2025-26">2025/26</button>
+              <button type="button" class="tab-btn" data-season="2026-27">2026/27 ● LIVE</button>
+            </div>
+            <span class="chip chip-arsenal-subtle" id="arsenalFocusBadge">Arsenal Focus: EPL · UCL · EFL · FA</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="search-trigger" id="btnCmdSearch" aria-label="Cari pemain, laga, atau halaman">
+            <span>Cari pemain / laga…</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button class="icon-btn" id="btnThemeToggle" title="Ubah Tema Gelap / Terang" aria-label="Ubah tema">◐</button>
+        </div>
+      </header>
+
+      <main class="content" id="appView" tabindex="-1">
+        <div class="loading-skeleton">Menyiapkan PitchIQ 25/26 Tactical Analytics Studio…</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Floating Compare Bar -->
+  <div class="compare-tray" id="compareTray" hidden>
+    <div id="compareTrayText" class="mono">0 pemain dipilih</div>
+    <div class="compare-tray-actions">
+      <button class="btn btn-ghost btn-sm" id="btnClearCompare">Reset</button>
+      <a class="btn btn-primary btn-sm" href="#/compare">Buka Perbandingan →</a>
+    </div>
+  </div>
+
+  <!-- Global Modal / Drawer Root -->
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal-panel" id="modalPanel" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <div class="chart-tooltip" id="chartTooltip" hidden></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

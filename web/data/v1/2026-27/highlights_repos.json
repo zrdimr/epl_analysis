@@ -1,0 +1,135 @@
+{
+  "highlights": [
+    {
+      "highlight_id": "hl26-ars-mun",
+      "title": "EPL 2026/27 MD16: Arsenal 3–2 Manchester United (20 Des 2026)",
+      "competition_id": "epl",
+      "match_id": "epl26-md16-ars-mun",
+      "match_date": "2026-12-20",
+      "category": "Big Match",
+      "source_name": "Premier League Official / Sky Sports / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Manchester+United+3-2+December+20+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl26-cs",
+      "title": "Community Shield 2026: Arsenal 3–0 Man City (Cardiff)",
+      "competition_id": "cs",
+      "match_id": "cs26-ars-mci",
+      "match_date": "2026-08-16",
+      "category": "Trophy",
+      "source_name": "Arsenal Official / The FA",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Manchester+City+3-0+Community+Shield+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl26-rma",
+      "title": "UCL 2026/27 MD6: Arsenal 2–4 Real Madrid",
+      "competition_id": "ucl",
+      "match_id": "ucl26-md6-ars-rma",
+      "match_date": "2026-12-09",
+      "category": "Big Match",
+      "source_name": "UEFA Official / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Real+Madrid+2-4+Champions+League+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl26-bha",
+      "title": "EPL 2026/27 MD5: Brighton 3–0 Arsenal",
+      "competition_id": "epl",
+      "match_id": "epl26-bha-ars",
+      "match_date": "2026-09-19",
+      "category": "Loss Autopsy",
+      "source_name": "Premier League Official / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Brighton+Arsenal+3-0+September+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl26-flt",
+      "title": "EFL Cup 2026/27 R4: Arsenal 1–1 Fleetwood Town (3–5 pen)",
+      "competition_id": "efl",
+      "match_id": "efl26-r4-ars-flt",
+      "match_date": "2026-10-27",
+      "category": "Upset",
+      "source_name": "EFL Official / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Fleetwood+Town+EFL+Cup+2026+penalties+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    }
+  ],
+  "repos": [
+    {
+      "name": "SoccerNet/SoccerNet & sn-spotting",
+      "url": "https://github.com/SoccerNet/sn-spotting",
+      "category": "Highlight & Action Spotting",
+      "stack": "PyTorch, ResNet/Baidu Embeddings",
+      "role_in_pitchiq": "Standar benchmark 17 kelas event, Ball Action Spotting, dan Replay Grounding.",
+      "license_note": "Riset & edukasi (cek NDA dataset video mentah)."
+    },
+    {
+      "name": "chadvik88/GoalHighlighter.AI",
+      "url": "https://github.com/chadvik88/GoalHighlighter.AI",
+      "category": "Auto-Highlight Multi-Modal",
+      "stack": "YOLOv5, OCR Papan Skor, Audio STFT",
+      "role_in_pitchiq": "Blueprint pendeteksi gol otomatis untuk rekaman lokal (BYOV).",
+      "license_note": "Open-source BYOV."
+    },
+    {
+      "name": "cimnine/obs-replay",
+      "url": "https://github.com/cimnine/obs-replay",
+      "category": "Rekam & Instant Replay",
+      "stack": "OBS Studio, obs-websocket v5, Web UI",
+      "role_in_pitchiq": "Panel browser Replay Desk untuk buffer rekaman lokal.",
+      "license_note": "Rekaman legal/lokal saja."
+    },
+    {
+      "name": "roboflow/sports",
+      "url": "https://github.com/roboflow/sports",
+      "category": "Computer Vision & Tracking",
+      "stack": "Python, YOLO, Supervision, Homography",
+      "role_in_pitchiq": "Deteksi keypoint lapangan, homography, & radar 2D.",
+      "license_note": "Open-source toolkit."
+    },
+    {
+      "name": "openfootball/england & champions-league",
+      "url": "https://github.com/openfootball/england",
+      "category": "Dataset Terbuka 2026/27",
+      "stack": "football.TXT (Public Domain)",
+      "role_in_pitchiq": "Jadwal & hasil terbuka untuk pembaruan musim berjalan 2026/27.",
+      "license_note": "Public Domain."
+    },
+    {
+      "name": "probberechts/soccerdata",
+      "url": "https://github.com/probberechts/soccerdata",
+      "category": "ETL Wrapper & Scraping",
+      "stack": "Python, Pandas, Local Cache",
+      "role_in_pitchiq": "Wrapper FBref, Understat, FotMob, Sofascore untuk sinkronisasi live 2026/27.",
+      "license_note": "Jalankan offline dengan cache & patuhi rate-limit."
+    }
+  ],
+  "provenance_tiers": [
+    { "tier": "ACTUAL (Tier A)", "badge": "TRACKING DATA AKTUAL", "detail": "Koordinat 25Hz riil 22 pemain & bola dari dataset terbuka berlisensi." },
+    { "tier": "EVENT_DRIVEN (Tier B)", "badge": "EVENT-DRIVEN", "detail": "Posisi bola & eksekutor dari koordinat event asli." },
+    { "tier": "TACTICAL_SIM (Tier C)", "badge": "REKONSTRUKSI TAKTIS", "detail": "Rekonstruksi gerak berbasis event log asli musim 2025/26 maupun 2026/27." }
+  ],
+  "kpi_glossary": [
+    { "term": "xG / npG", "meaning": "Expected Goals & Non-Penalty Goals." },
+    { "term": "PSxG+/-", "meaning": "Selisih kualitas tembakan mengarah gawang vs gol kebobolan." },
+    { "term": "CBIT", "meaning": "Clearances + Blocks + Interceptions + Tackles." },
+    { "term": "SCA / GCA", "meaning": "Shot/Goal-Creating Actions per 90 menit." },
+    { "term": "PPDA", "meaning": "Passes Allowed Per Defensive Action (indikator pressing)." }
+  ],
+  "limitations": [
+    "Data musim 2026/27 adalah snapshot mid-season per 20 Desember 2026 (EPL Pekan 16, UCL MD6). Tabel UCL 2026/27 menampilkan 19 klub terverifikasi/utama sampai snapshot ETL penuh dijalankan.",
+    "Hasil Community Shield (3–0), EFL Cup R4 (Fleetwood 1–1 / 3–5 pen), Brighton 3–0 Arsenal, Arsenal 2–4 Real Madrid, top 7 poin EPL, dan Arsenal 37 poin (28–14) terverifikasi; W/D/L & GF/GA rinci tim peringkat tengah-bawah bertanda PARTIAL."
+  ]
+}

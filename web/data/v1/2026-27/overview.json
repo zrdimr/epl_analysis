@@ -1,0 +1,91 @@
+{
+  "season": "2026/27",
+  "dataset_version": "2026-27.v1",
+  "as_of_date": "2026-12-20",
+  "is_live_season": true,
+  "headline": "Arsenal Memimpin EPL 2026/27 (+6 Poin) & Juara Community Shield — Sedang Berjalan",
+  "subheadline": "Snapshot mid-season per 20 Desember 2026: EPL Pekan 16, UCL League Phase Matchday 6, Community Shield (Juara), EFL Cup (Gugur R4), & FA Cup (Mulai Jan 2027).",
+  "kpis": [
+    {
+      "label": "Puncak EPL 2026/27",
+      "value": "37 Poin",
+      "delta": "+6 poin dari Man City",
+      "sub": "16 Main · 11M 4S 1K · GD +14 (28-14)",
+      "tone": "arsenal",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Community Shield",
+      "value": "JUARA 🏆",
+      "delta": "Arsenal 3–0 Man City",
+      "sub": "16 Agu 2026 · Calafiori, Havertz, Ødegaard",
+      "tone": "elite",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "UCL League Phase (MD6)",
+      "value": "#9 · 11 Poin",
+      "delta": "3M · 2S · 1K (11–8)",
+      "sub": "Terakhir kalah 2–4 vs Real Madrid (9 Des)",
+      "tone": "ucl",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "EFL Cup (Carabao)",
+      "value": "Gugur R4",
+      "delta": "1–1 (3–5 pen) Fleetwood",
+      "sub": "Kejutan terbesar musim ini (27 Okt 2026)",
+      "tone": "waste",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "FA Cup 2026/27",
+      "value": "Aktif (R3)",
+      "delta": "Mulai Januari 2027",
+      "sub": "Total 5 kompetisi musim 26/27",
+      "tone": "epl",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Top Assist EPL (LIVE)",
+      "value": "6 Assist",
+      "delta": "Declan Rice (Arsenal)",
+      "sub": "Top Skor EPL: Erling Haaland (~15 gol)",
+      "tone": "neutral",
+      "quality": "VERIFIED"
+    }
+  ],
+  "season_narrative": [
+    {
+      "phase": "Agu 2026",
+      "title": "Start Sempurna & Trofi Community Shield",
+      "detail": "Arsenal membuka musim dengan menghancurkan Man City 3–0 di Cardiff (Calafiori 1', Havertz 28', Ødegaard 48') sekaligus mengintegrasikan Bruno Guimarães, Konsa, Tzolis, dan Meslier.",
+      "tag": "TROPHY"
+    },
+    {
+      "phase": "Sep 2026",
+      "title": "Satu-satunya Kekalahan EPL & Kemenangan Napoli",
+      "detail": "Arsenal menang 1–0 di markas Napoli pada MD1 UCL (9 Sep), namun menelan satu-satunya kekalahan EPL sejauh ini: 0–3 di markas Brighton (19 Sep).",
+      "tag": "SETBACK"
+    },
+    {
+      "phase": "Okt – Nov 2026",
+      "title": "Upset EFL Cup vs Stabilitas Eropa",
+      "detail": "Menekuk Lille 3–0 dan menahan imbang Bayern (2–2 A) serta Dortmund (1–1 H). Namun tersingkir secara mengejutkan oleh tim League Two Fleetwood Town (1–1, 3–5 pen) di R4 EFL Cup.",
+      "tag": "UPSET"
+    },
+    {
+      "phase": "Des 2026 (Sekarang)",
+      "title": "Unggul 6 Poin di EPL, Evaluasi Pasca Real Madrid",
+      "detail": "Kalah 2–4 dari Real Madrid (pemuncak 18 poin) di Emirates pada MD6 UCL (9 Des) membuat Arsenal turun ke #9, namun bangkit menaklukkan Man Utd 3–2 (20 Des, Tzolis 7', Hincapié 32', Havertz 49'; Bruno 45+4' p, 53') untuk mengunci #1 EPL dengan 37 poin.",
+      "tag": "LIVE"
+    }
+  ],
+  "english_six_comparison": [
+    { "team": "Arsenal", "epl_rank": 1, "epl_pts": 37, "ucl_rank": 9, "ucl_pts": 11, "ucl_finish": "Play-off Zone (MD6)", "dual_tax_index": 76 },
+    { "team": "Liverpool", "epl_rank": 4, "epl_pts": 29, "ucl_rank": 7, "ucl_pts": 11, "ucl_finish": "Top 8 (MD6)", "dual_tax_index": 79 },
+    { "team": "Manchester City", "epl_rank": 2, "epl_pts": 31, "ucl_rank": 12, "ucl_pts": 10, "ucl_finish": "Play-off Zone (MD6)", "dual_tax_index": 81 },
+    { "team": "Aston Villa", "epl_rank": 11, "epl_pts": 21, "ucl_rank": 15, "ucl_pts": 9, "ucl_finish": "Play-off Zone (MD6)", "dual_tax_index": 88 },
+    { "team": "Manchester United", "epl_rank": 19, "epl_pts": 14, "ucl_rank": 18, "ucl_pts": 8, "ucl_finish": "Play-off Zone (MD6)", "dual_tax_index": 96 }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "provenance_note": "Snapshot mid-season 2026/27 (per 20 Des 2026 · 25 laga Arsenal, 47 gol masuk, 25 kebobolan). Distribusi zona & sub-metrik xG bersifat ESTIMATED.",
+  "goal_anatomy": {
+    "arsenal_goals_by_phase": [
+      { "phase": "Open Play Build-up", "scored": 23, "conceded": 11, "xg_per_shot": 0.14 },
+      { "phase": "Corner / Set-Piece", "scored": 12, "conceded": 5, "xg_per_shot": 0.17 },
+      { "phase": "Fast Break / Counter", "scored": 6, "conceded": 6, "xg_per_shot": 0.22 },
+      { "phase": "Penalty", "scored": 4, "conceded": 2, "xg_per_shot": 0.79 },
+      { "phase": "Direct Free Kick / 2nd Ball", "scored": 2, "conceded": 1, "xg_per_shot": 0.09 }
+    ],
+    "goals_by_assist_zone": [
+      { "zone": "Right Half-Space (Saka/Ødegaard)", "goals": 13, "share": 27.7 },
+      { "zone": "Set-Piece Delivery (Rice)", "goals": 12, "share": 25.5 },
+      { "zone": "Left Half-Space (Eze/Tzolis)", "goals": 9, "share": 19.1 },
+      { "zone": "Byline Cutback", "goals": 7, "share": 14.9 },
+      { "zone": "Central Through-Ball (Zone 14)", "goals": 4, "share": 8.5 },
+      { "zone": "Individual / Penalty", "goals": 2, "share": 4.3 }
+    ],
+    "time_band_profile": [
+      { "band": "0–15'", "scored": 9, "conceded": 3 },
+      { "band": "16–30'", "scored": 8, "conceded": 3 },
+      { "band": "31–45'+", "scored": 7, "conceded": 4 },
+      { "band": "46–60'", "scored": 9, "conceded": 5 },
+      { "band": "61–75'", "scored": 7, "conceded": 6 },
+      { "band": "76–90'+", "scored": 7, "conceded": 4 }
+    ],
+    "shot_map_sample": [
+      { "x": 93.2, "y": 24.5, "xg": 0.22, "outcome": "GOAL", "player": "R. Calafiori", "match": "ARS 3–0 MCI (CS)", "minute": "1'" },
+      { "x": 95.8, "y": 33.4, "xg": 0.38, "outcome": "GOAL", "player": "K. Havertz", "match": "ARS 3–0 MCI (CS)", "minute": "28'" },
+      { "x": 86.4, "y": 35.1, "xg": 0.14, "outcome": "GOAL", "player": "M. Ødegaard", "match": "ARS 3–0 MCI (CS)", "minute": "48'" },
+      { "x": 96.1, "y": 32.8, "xg": 0.44, "outcome": "GOAL", "player": "V. Gyökeres", "match": "ARS 1–1 BVB", "minute": "9'" },
+      { "x": 94.5, "y": 38.2, "xg": 0.31, "outcome": "MISS", "player": "V. Gyökeres", "match": "BHA 3–0 ARS", "minute": "53'" },
+      { "x": 92.8, "y": 30.1, "xg": 0.26, "outcome": "SAVED", "player": "C. Tzolis", "match": "ARS 1–1 FLT", "minute": "71'" },
+      { "x": 96.7, "y": 35.0, "xg": 0.42, "outcome": "MISS", "player": "K. Havertz", "match": "ARS 2–4 RMA", "minute": "68'" },
+      { "x": 90.4, "y": 42.6, "xg": 0.19, "outcome": "GOAL", "player": "B. Saka", "match": "ARS 3–0 LIL", "minute": "74'" }
+    ]
+  },
+  "loss_cause_distribution": [
+    { "cause": "TRANSITION", "label": "Transisi Defensif / Ruang Belakang", "count": 2, "share_pct": 67, "color": "#38BDF8" },
+    { "cause": "FINISHING_WASTE", "label": "Pemborosan Peluang (xG Waste)", "count": 2, "share_pct": 67, "color": "#F43F5E" },
+    { "cause": "PENALTY_DISCIPLINE", "label": "Rotasi Berat & Adu Penalti", "count": 1, "share_pct": 33, "color": "#F59E0B" },
+    { "cause": "TACTICAL_MATCHUP", "label": "Pressing Tinggi Lawan / High-Line", "count": 2, "share_pct": 67, "color": "#A78BFA" }
+  ],
+  "wasted_potential": {
+    "arsenal_metrics": [
+      { "label": "Finishing Delta (EPL)", "value": "-2.2 Gol", "sub": "28 Gol vs 30.2 xG (MD16)", "tone": "waste" },
+      { "label": "Points vs xPts (EPL)", "value": "+3.6 Poin", "sub": "37 Pts vs 33.4 xPts", "tone": "elite" },
+      { "label": "EFL Cup Exit Cost", "value": "xG 2.4 vs 0.6", "sub": "Kalah penalti vs Fleetwood Town", "tone": "waste" },
+      { "label": "UCL Conceded Spike", "value": "4 Gol (MD6)", "sub": "50% kebobolan UCL terjadi vs Madrid", "tone": "warning" }
+    ],
+    "epl_xpts_delta": [
+      { "team": "Arsenal", "pts": 37, "xpts": 33.4, "delta": 3.6, "gf_xg_delta": -2.2, "is_arsenal": true },
+      { "team": "Manchester City", "pts": 31, "xpts": 29.8, "delta": 1.2, "gf_xg_delta": 1.0, "is_arsenal": false },
+      { "team": "Brighton", "pts": 30, "xpts": 27.9, "delta": 2.1, "gf_xg_delta": 1.4, "is_arsenal": false },
+      { "team": "Liverpool", "pts": 29, "xpts": 28.1, "delta": 0.9, "gf_xg_delta": -0.9, "is_arsenal": false },
+      { "team": "Leeds United", "pts": 27, "xpts": 24.2, "delta": 2.8, "gf_xg_delta": 1.6, "is_arsenal": false },
+      { "team": "Chelsea", "pts": 23, "xpts": 25.1, "delta": -2.1, "gf_xg_delta": -0.4, "is_arsenal": false },
+      { "team": "Manchester United", "pts": 14, "xpts": 19.8, "delta": -5.8, "gf_xg_delta": -2.6, "is_arsenal": false },
+      { "team": "Crystal Palace", "pts": 13, "xpts": 16.4, "delta": -3.4, "gf_xg_delta": -1.8, "is_arsenal": false }
+    ],
+    "points_dropped_from_winning": [
+      { "team": "Man Utd", "dropped": 11 },
+      { "team": "Chelsea", "dropped": 8 },
+      { "team": "Tottenham", "dropped": 7 },
+      { "team": "Liverpool", "dropped": 6 },
+      { "team": "Man City", "dropped": 5 },
+      { "team": "Arsenal", "dropped": 4 }
+    ]
+  },
+  "tactical_perspectives": [
+    { "title": "Efek Bruno Guimarães", "metric": "Prog Passes +14% · Duel Tengah Naik", "insight": "Trio Bruno–Rice–Zubimendi memberi kontrol transisi lebih baik dan memicu 6 assist Declan Rice di EPL." },
+    { "title": "Celah High-Line di Big Games", "metric": "7 Gol Kebobolan (BHA + RMA)", "insight": "Dua kekalahan waktu normal (0–3 Brighton & 2–4 Real Madrid) sama-sama datang dari ekspos ruang belakang bek sayap." },
+    { "title": "Adaptasi Tanpa Martinelli", "metric": "Left Half-Space -5% share", "insight": "Transisi sayap kiri dari Martinelli ke Eze/Tzolis berjalan bertahap; Ødegaard & Havertz mengambil alih beban gol." },
+    { "title": "Risiko Rotasi Domestik", "metric": "Upset Fleetwood (R4 EFL)", "insight": "Pergantian pemain masif tanpa striker klinis membuat dominasi 2.4 xG gagal dikonversi sebelum adu penalti." }
+  ]
+}

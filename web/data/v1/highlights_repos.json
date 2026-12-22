@@ -1,0 +1,216 @@
+{
+  "highlights": [
+    {
+      "highlight_id": "hl-ucl-final",
+      "title": "Final UCL 2025/26: PSG 1–1 Arsenal (4–3 Pen) — Extended Highlights",
+      "competition_id": "ucl",
+      "match_id": "ucl-final-psg-ars",
+      "match_date": "2026-05-30",
+      "category": "Final",
+      "source_name": "Official Search / UEFA / ScoreBat Feed",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=PSG+Arsenal+Champions+League+Final+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl-efl-final",
+      "title": "Final EFL Cup 2025/26: Arsenal 0–2 Manchester City",
+      "competition_id": "efl",
+      "match_id": "efl-final-ars-mci",
+      "match_date": "2026-03-22",
+      "category": "Final",
+      "source_name": "EFL Official / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Manchester+City+Carabao+Cup+Final+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl-fac-sou",
+      "title": "FA Cup QF 2025/26: Southampton 2–1 Arsenal",
+      "competition_id": "fac",
+      "match_id": "fac-qf-sou-ars",
+      "match_date": "2026-04-04",
+      "category": "Quarter-Final",
+      "source_name": "The FA Cup Official / Search",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Southampton+Arsenal+FA+Cup+2026+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl-ucl-atm",
+      "title": "UCL LP MD3: Arsenal 4–0 Atlético Madrid",
+      "competition_id": "ucl",
+      "match_id": "ucl-lp3-ars-atm",
+      "match_date": "2025-10-21",
+      "category": "Big Win",
+      "source_name": "Arsenal Official / UEFA",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Atletico+Madrid+4-0+2025+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl-ucl-bay",
+      "title": "UCL LP MD5: Arsenal 3–1 Bayern Munich",
+      "competition_id": "ucl",
+      "match_id": "ucl-lp5-ars-bay",
+      "match_date": "2025-11-26",
+      "category": "Big Win",
+      "source_name": "Arsenal Official / UEFA",
+      "embed_url": null,
+      "external_url": "https://www.youtube.com/results?search_query=Arsenal+Bayern+Munich+3-1+2025+highlights",
+      "duration_label": "Link Resmi",
+      "provenance": "OFFICIAL_LINK"
+    },
+    {
+      "highlight_id": "hl-scorebat",
+      "title": "ScoreBat Free Football Video Highlights Feed (CORS JSON API)",
+      "competition_id": "epl",
+      "match_id": null,
+      "match_date": "Live Feed",
+      "category": "API Embed",
+      "source_name": "ScoreBat Video API",
+      "embed_url": null,
+      "external_url": "https://www.scorebat.com/video-api/",
+      "duration_label": "Free API",
+      "provenance": "OFFICIAL_API"
+    }
+  ],
+  "repos": [
+    {
+      "name": "SoccerNet/SoccerNet & sn-spotting",
+      "url": "https://github.com/SoccerNet/sn-spotting",
+      "category": "Highlight & Action Spotting",
+      "stack": "PyTorch, ResNet/Baidu Embeddings",
+      "role_in_pitchiq": "Standar benchmark 17 kelas event, Ball Action Spotting, dan Replay Grounding (sinkronisasi klip slow-mo ke timestamp live).",
+      "license_note": "Riset & edukasi (cek NDA dataset video mentah)."
+    },
+    {
+      "name": "chadvik88/GoalHighlighter.AI",
+      "url": "https://github.com/chadvik88/GoalHighlighter.AI",
+      "category": "Auto-Highlight Multi-Modal",
+      "stack": "YOLOv5, OCR Papan Skor, Audio STFT",
+      "role_in_pitchiq": "Blueprint pendeteksi gol otomatis menggunakan deteksi bola/pemain + perubahan skor + lonjakan sorakan penonton.",
+      "license_note": "Open-source untuk video milik sendiri (BYOV)."
+    },
+    {
+      "name": "cimnine/obs-replay",
+      "url": "https://github.com/cimnine/obs-replay",
+      "category": "Rekam & Instant Replay",
+      "stack": "OBS Studio, obs-websocket v5, Web UI",
+      "role_in_pitchiq": "Panel browser Replay Desk untuk menyimpan dan memutar ulang buffer rekaman laga lokal secara instan.",
+      "license_note": "Gunakan hanya pada rekaman legal/lokal."
+    },
+    {
+      "name": "JoshuaPotter/replay-buffer-pro",
+      "url": "https://github.com/JoshuaPotter/replay-buffer-pro",
+      "category": "Rekam & Instant Replay",
+      "stack": "OBS Plugin, obs-websocket SaveClip",
+      "role_in_pitchiq": "Menyimpan klip multi-durasi sekaligus (15 detik klip gol vs 3 menit build-up taktis) tanpa re-encoding.",
+      "license_note": "Open-source OBS plugin."
+    },
+    {
+      "name": "roboflow/sports",
+      "url": "https://github.com/roboflow/sports",
+      "category": "Computer Vision & Tracking",
+      "stack": "Python, YOLO, Supervision, Homography",
+      "role_in_pitchiq": "Deteksi keypoint lapangan, proyeksi homography piksel ke koordinat meter (105×68m), & radar 2D top-down.",
+      "license_note": "Open-source toolkit."
+    },
+    {
+      "name": "tryolabs/soccer-video-analytics",
+      "url": "https://github.com/tryolabs/soccer-video-analytics",
+      "category": "Computer Vision & Tracking",
+      "stack": "Python, OpenCV, Optical Flow",
+      "role_in_pitchiq": "Kompensasi gerak kamera pan/zoom, kalkulasi ball possession otomatis, dan pass counter.",
+      "license_note": "Open-source reference."
+    },
+    {
+      "name": "Darkmyter/Football-Players-Tracking",
+      "url": "https://github.com/Darkmyter/Football-Players-Tracking",
+      "category": "Computer Vision & Tracking",
+      "stack": "YOLOv8, ByteTrack MOT",
+      "role_in_pitchiq": "Pelacakan ID pemain, wasit, dan bola yang konsisten lintas frame.",
+      "license_note": "Open-source MIT/academic."
+    },
+    {
+      "name": "openfootball/england & champions-league",
+      "url": "https://github.com/openfootball/england",
+      "category": "Dataset Terbuka 2025/26",
+      "stack": "football.TXT (Public Domain)",
+      "role_in_pitchiq": "Jadwal & hasil pertandingan EPL dan UCL 2025/26 bebas API key untuk pipeline ingestion.",
+      "license_note": "Public Domain."
+    },
+    {
+      "name": "olbauday/FPL-Core-Insights",
+      "url": "https://github.com/olbauday/FPL-Core-Insights",
+      "category": "Dataset Terbuka 2025/26",
+      "stack": "CSV / Python / Player ID Bridge",
+      "role_in_pitchiq": "Statistik pemain EPL diperkaya CBIT + cakupan UCL & cup dengan ID pemain selaras.",
+      "license_note": "Open-source analytics dataset."
+    },
+    {
+      "name": "probberechts/soccerdata",
+      "url": "https://github.com/probberechts/soccerdata",
+      "category": "ETL Wrapper & Scraping",
+      "stack": "Python, Pandas, Local Cache",
+      "role_in_pitchiq": "Mengumpulkan data dari FBref, Understat, WhoScored, Sofascore, FotMob, SoFIFA, & ClubElo.",
+      "license_note": "Jalankan offline dengan cache & patuhi rate-limit."
+    },
+    {
+      "name": "PySport/kloppy",
+      "url": "https://github.com/PySport/kloppy",
+      "category": "Standarisasi Tracking Data",
+      "stack": "Python",
+      "role_in_pitchiq": "Standardisasi format event & tracking dari SkillCorner, Metrica, StatsBomb, dan Opta.",
+      "license_note": "Open-source BSD."
+    },
+    {
+      "name": "SkillCorner/opendata & metrica-sports/sample-data",
+      "url": "https://github.com/SkillCorner/opendata",
+      "category": "Tracking Data 25Hz",
+      "stack": "JSON / CSV 25Hz Frames",
+      "role_in_pitchiq": "Sumber tracking data koordinat riil untuk benchmark replay Tier A.",
+      "license_note": "Cek atribusi & lisensi open sample."
+    },
+    {
+      "name": "probberechts/d3-soccer",
+      "url": "https://github.com/probberechts/d3-soccer",
+      "category": "Visualisasi Web 2D",
+      "stack": "JavaScript, D3",
+      "role_in_pitchiq": "Referensi visualisasi lapangan, passing network, heatmap, dan pitch control berbasis web.",
+      "license_note": "Open-source."
+    },
+    {
+      "name": "cyntler/football2d",
+      "url": "https://github.com/cyntler/football2d",
+      "category": "Visualisasi Web 2D",
+      "stack": "HTML5 Canvas, Vanilla JS",
+      "role_in_pitchiq": "Referensi mesin simulasi & animasi 2D HTML5 Canvas tanpa framework berat.",
+      "license_note": "Open-source."
+    }
+  ],
+  "provenance_tiers": [
+    { "tier": "ACTUAL (Tier A)", "badge": "TRACKING DATA AKTUAL", "detail": "Koordinat 25Hz riil 22 pemain & bola dari dataset terbuka berlisensi (SkillCorner/Metrica)." },
+    { "tier": "EVENT_DRIVEN (Tier B)", "badge": "EVENT-DRIVEN", "detail": "Posisi bola & eksekutor dari koordinat event asli (Understat/StatsBomb 360) dengan interpolasi gerak." },
+    { "tier": "TACTICAL_SIM (Tier C)", "badge": "REKONSTRUKSI TAKTIS", "detail": "Rekonstruksi gerak formasi & bola berbasis event log asli (menit gol/kartu/xG) — bukan tracking 25Hz mentah." }
+  ],
+  "kpi_glossary": [
+    { "term": "xG / npG", "meaning": "Expected Goals (probabilitas peluang menjadi gol 0–1) dan Non-Penalty Goals (gol tanpa penalti)." },
+    { "term": "PSxG / PSxG+/-", "meaning": "Post-Shot Expected Goals: kualitas tembakan mengarah gawang. Nilai positif (+) pada kiper berarti menyelamatkan lebih banyak gol dari ekspektasi." },
+    { "term": "CBIT", "meaning": "Gabungan aksi bertahan inti: Clearances + Blocks + Interceptions + Tackles." },
+    { "term": "SCA / GCA", "meaning": "Shot-Creating Actions & Goal-Creating Actions per 90 menit (2 aksi ofensif terakhir sebelum tembakan/gol)." },
+    { "term": "xA & xGChain", "meaning": "Expected Assists & keterlibatan total xG dalam seluruh rantai penguasaan bola yang berujung tembakan." },
+    { "term": "PPDA", "meaning": "Passes Allowed Per Defensive Action — makin rendah angkanya, makin agresif pressing tinggi tim." },
+    { "term": "Field Tilt%", "meaning": "Persentase dominasi umpan di sepertiga akhir lapangan dibanding lawan." },
+    { "term": "xPts Delta", "meaning": "Selisih poin aktual dibanding poin ekspektasi dari kualitas peluang (positif = efisien, negatif = potensi terbuang)." }
+  ],
+  "limitations": [
+    "Rekam dan auto-clipping siaran langsung ber-DRM (Sky/TNT/Vidio/beIN) dilarang dan tidak disertakan; companion-video hanya untuk rekaman lokal legal (BYOV).",
+    "Data tracking 25Hz mentah seluruh laga EPL/UCL 2025/26 bersifat komersial (Second Spectrum/Opta), sehingga replay di V1 memakai label transparan TACTICAL_SIM berbasis event terverifikasi.",
+    "Klasemen akhir EPL (20 tim), UCL League Phase (36 tim), hasil kompetisi Arsenal, Golden Boot & top assist terverifikasi; beberapa sub-KPI lanjutan pemain (PSxG, xGChain, CBIT) & GF/GA detail UCL #13–36 ditandai ESTIMATED/PARTIAL sampai pipeline ETL live (soccerdata/FPL-Core-Insights) dijalankan lokal."
+  ]
+}

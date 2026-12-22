@@ -1,0 +1,89 @@
+{
+  "provenance_note": "Distribusi zona tembakan, xG flow detail, dan sub-metrik taktis bersifat ESTIMATED (terkalibrasi terhadap skor akhir & total gol terverifikasi 2025/26).",
+  "goal_anatomy": {
+    "arsenal_goals_by_phase": [
+      { "phase": "Open Play Build-up", "scored": 58, "conceded": 18, "xg_per_shot": 0.13 },
+      { "phase": "Corner / Set-Piece", "scored": 29, "conceded": 11, "xg_per_shot": 0.16 },
+      { "phase": "Fast Break / Counter", "scored": 19, "conceded": 8, "xg_per_shot": 0.21 },
+      { "phase": "Penalty", "scored": 10, "conceded": 4, "xg_per_shot": 0.79 },
+      { "phase": "Direct Free Kick / 2nd Ball", "scored": 5, "conceded": 2, "xg_per_shot": 0.08 }
+    ],
+    "goals_by_assist_zone": [
+      { "zone": "Right Half-Space (Saka/Ødegaard)", "goals": 32, "share": 26.4 },
+      { "zone": "Left Half-Space (Martinelli/Eze)", "goals": 24, "share": 19.8 },
+      { "zone": "Set-Piece Delivery (Rice/Saka)", "goals": 29, "share": 24.0 },
+      { "zone": "Byline Cutback", "goals": 18, "share": 14.9 },
+      { "zone": "Central Through-Ball (Zone 14)", "goals": 11, "share": 9.1 },
+      { "zone": "Individual / Penalty", "goals": 7, "share": 5.8 }
+    ],
+    "time_band_profile": [
+      { "band": "0–15'", "scored": 18, "conceded": 5 },
+      { "band": "16–30'", "scored": 16, "conceded": 4 },
+      { "band": "31–45'+", "scored": 21, "conceded": 7 },
+      { "band": "46–60'", "scored": 20, "conceded": 8 },
+      { "band": "61–75'", "scored": 24, "conceded": 11 },
+      { "band": "76–90'+", "scored": 22, "conceded": 8 }
+    ],
+    "shot_map_sample": [
+      { "x": 96.5, "y": 33.2, "xg": 0.42, "outcome": "GOAL", "player": "V. Gyökeres", "match": "ARS 4–0 ATM", "minute": "67'" },
+      { "x": 94.0, "y": 29.8, "xg": 0.24, "outcome": "GOAL", "player": "K. Havertz", "match": "PSG 1–1 ARS", "minute": "6'" },
+      { "x": 98.2, "y": 35.1, "xg": 0.36, "outcome": "GOAL", "player": "Gabriel M.", "match": "ARS 4–0 ATM", "minute": "57'" },
+      { "x": 91.4, "y": 24.5, "xg": 0.14, "outcome": "GOAL", "player": "G. Martinelli", "match": "ARS 3–1 BAY", "minute": "76'" },
+      { "x": 88.2, "y": 43.0, "xg": 0.09, "outcome": "SAVED", "player": "B. Saka", "match": "LIV 1–0 ARS", "minute": "52'" },
+      { "x": 97.1, "y": 31.0, "xg": 0.48, "outcome": "MISS", "player": "V. Gyökeres", "match": "ARS 0–2 MCI", "minute": "41'" },
+      { "x": 93.8, "y": 37.5, "xg": 0.31, "outcome": "SAVED", "player": "B. Saka", "match": "PSG 1–1 ARS", "minute": "82'" },
+      { "x": 95.2, "y": 33.9, "xg": 0.39, "outcome": "MISS", "player": "K. Havertz", "match": "SOU 2–1 ARS", "minute": "73'" },
+      { "x": 84.5, "y": 35.8, "xg": 0.06, "outcome": "BLOCKED", "player": "M. Ødegaard", "match": "ARS 1–2 BOU", "minute": "68'" },
+      { "x": 92.6, "y": 41.2, "xg": 0.18, "outcome": "GOAL", "player": "N. Madueke", "match": "BRU 0–3 ARS", "minute": "25'" },
+      { "x": 96.0, "y": 38.4, "xg": 0.29, "outcome": "MISS", "player": "L. Trossard", "match": "MCI 2–1 ARS", "minute": "86'" },
+      { "x": 89.5, "y": 27.6, "xg": 0.12, "outcome": "SAVED", "player": "D. Rice", "match": "AVL 2–1 ARS", "minute": "61'" },
+      { "x": 99.1, "y": 34.4, "xg": 0.55, "outcome": "MISS", "player": "V. Gyökeres", "match": "MUN 3–2 ARS", "minute": "58'" },
+      { "x": 94.3, "y": 32.1, "xg": 0.33, "outcome": "GOAL", "player": "B. Saka", "match": "SLA 0–3 ARS", "minute": "31'" },
+      { "x": 90.2, "y": 44.1, "xg": 0.11, "outcome": "BLOCKED", "player": "E. Eze", "match": "ARS 1–2 BOU", "minute": "79'" },
+      { "x": 93.4, "y": 29.0, "xg": 0.22, "outcome": "GOAL", "player": "G. Martinelli", "match": "ATH 0–2 ARS", "minute": "71'" },
+      { "x": 95.8, "y": 35.6, "xg": 0.37, "outcome": "GOAL", "player": "G. Jesus", "match": "INT 1–3 ARS", "minute": "48'" },
+      { "x": 87.3, "y": 30.5, "xg": 0.08, "outcome": "SAVED", "player": "M. Zubimendi", "match": "ARS 0–2 MCI", "minute": "72'" }
+    ]
+  },
+  "loss_cause_distribution": [
+    { "cause": "FATIGUE", "label": "Kelelahan & Rotasi Jadwal (<4 Hari)", "count": 4, "share_pct": 50, "color": "#F59E0B" },
+    { "cause": "FINISHING_WASTE", "label": "Pemborosan Peluang (xG Waste)", "count": 3, "share_pct": 38, "color": "#F43F5E" },
+    { "cause": "SET_PIECE", "label": "Kebobolan Bola Mati / Duel Udara", "count": 2, "share_pct": 25, "color": "#A78BFA" },
+    { "cause": "TRANSITION", "label": "Transisi Defensif / Ruang Belakang", "count": 3, "share_pct": 38, "color": "#38BDF8" },
+    { "cause": "GAME_STATE", "label": "Manajemen Keunggulan & Menit Kritis", "count": 2, "share_pct": 25, "color": "#EF0107" }
+  ],
+  "wasted_potential": {
+    "arsenal_metrics": [
+      { "label": "Finishing Delta (EPL)", "value": "-2.4 Gol", "sub": "71 Gol vs 73.4 xG", "tone": "waste" },
+      { "label": "Big Chances Missed", "value": "52 Peluang", "sub": "Semua kompetisi (estimasi)", "tone": "waste" },
+      { "label": "Points vs xPts (EPL)", "value": "+3.8 Poin", "sub": "85 Pts vs 81.2 xPts (Efisiensi)", "tone": "elite" },
+      { "label": "Entry-to-Shot Waste", "value": "61.4%", "sub": "Final-3rd entry tanpa tembakan", "tone": "warning" }
+    ],
+    "epl_xpts_delta": [
+      { "team": "Arsenal", "pts": 85, "xpts": 81.2, "delta": 3.8, "gf_xg_delta": -2.4, "is_arsenal": true },
+      { "team": "Manchester City", "pts": 78, "xpts": 76.5, "delta": 1.5, "gf_xg_delta": 1.2, "is_arsenal": false },
+      { "team": "Manchester United", "pts": 71, "xpts": 63.8, "delta": 7.2, "gf_xg_delta": 5.8, "is_arsenal": false },
+      { "team": "Aston Villa", "pts": 65, "xpts": 60.4, "delta": 4.6, "gf_xg_delta": 1.9, "is_arsenal": false },
+      { "team": "Liverpool", "pts": 60, "xpts": 65.1, "delta": -5.1, "gf_xg_delta": -3.5, "is_arsenal": false },
+      { "team": "Chelsea", "pts": 52, "xpts": 60.5, "delta": -8.5, "gf_xg_delta": -3.9, "is_arsenal": false },
+      { "team": "Tottenham", "pts": 41, "xpts": 49.2, "delta": -8.2, "gf_xg_delta": -3.4, "is_arsenal": false },
+      { "team": "Brighton", "pts": 53, "xpts": 58.2, "delta": -5.2, "gf_xg_delta": -3.7, "is_arsenal": false },
+      { "team": "Bournemouth", "pts": 57, "xpts": 55.6, "delta": 1.4, "gf_xg_delta": 1.1, "is_arsenal": false },
+      { "team": "Wolves", "pts": 20, "xpts": 27.9, "delta": -7.9, "gf_xg_delta": -4.8, "is_arsenal": false }
+    ],
+    "points_dropped_from_winning": [
+      { "team": "Chelsea", "dropped": 19 },
+      { "team": "Tottenham", "dropped": 18 },
+      { "team": "Liverpool", "dropped": 15 },
+      { "team": "Newcastle", "dropped": 14 },
+      { "team": "Man City", "dropped": 11 },
+      { "team": "Arsenal", "dropped": 8 }
+    ]
+  },
+  "tactical_perspectives": [
+    { "title": "Pressing & Territory", "metric": "PPDA 8.4 · Field Tilt 66.8%", "insight": "Arsenal menjadi tim paling disiplin mengurung lawan di sepertiga akhir tanpa mengorbankan struktur rest-defense 3-2." },
+    { "title": "Set-Piece Lab", "metric": "29 Gol Bola Mati (~24%)", "insight": "Senjata konsisten di EPL & UCL, tetapi kebobolan 2 gol sundulan beruntun pada Final EFL vs Man City membuka celah marking tiang dekat." },
+    { "title": "Beban 4 Kompetisi", "metric": "63 Laga · 3.1 Hari Istirahat (Apr)", "insight": "Penurunan paling tajam terjadi pada 22 Mar – 19 Apr saat jadwal puncak EFL, FA Cup, UCL QF, dan EPL bertumpuk tanpa rotasi segar." },
+    { "title": "Game-State Control", "metric": "8 Poin Terbuang Saat Unggul", "insight": "Terbaik di Inggris dalam menjaga keunggulan di EPL, namun gagal mengunci 1–0 pada Final UCL Budapest setelah penalti menit 65'." }
+  ]
+}

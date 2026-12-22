@@ -1,0 +1,91 @@
+{
+  "season": "2025/26",
+  "dataset_version": "2025-26.v1",
+  "as_of_date": "2026-05-31",
+  "headline": "Arsenal Juara Premier League 2025/26 — Akhir Penantian 22 Tahun, Nyaris Quadruple",
+  "subheadline": "Platform analitik retrospektif EPL (20 klub), UEFA Champions League (36 klub), dan bedah menyeluruh Arsenal FC lintas 4 kompetisi.",
+  "kpis": [
+    {
+      "label": "Juara EPL 2025/26",
+      "value": "85 Poin",
+      "delta": "+7 poin dari Man City",
+      "sub": "26M · 7S · 5K · GD +44 (71-27)",
+      "tone": "arsenal",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "UCL League Phase",
+      "value": "8 / 8 Menang",
+      "delta": "24 Poin · Rank #1",
+      "sub": "23 GM · 4 GK · Runner-up Final (PSG pen 3-4)",
+      "tone": "ucl",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Total Gol Arsenal",
+      "value": "121 Gol",
+      "delta": "Semua 4 Kompetisi",
+      "sub": "Top Skor: Viktor Gyökeres (21 gol)",
+      "tone": "elite",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Laga Kalah / Gugur",
+      "value": "8 Momen",
+      "delta": "5 EPL · 3 Cup/Final",
+      "sub": "EFL Final · FA Cup QF · UCL Final (pen)",
+      "tone": "waste",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Wakil Inggris UCL",
+      "value": "6 Klub",
+      "delta": "Rekor UEFA 25/26",
+      "sub": "ARS, LIV, TOT, CHE, MCI, NEW",
+      "tone": "epl",
+      "quality": "VERIFIED"
+    },
+    {
+      "label": "Golden Boot EPL",
+      "value": "27 Gol",
+      "delta": "Erling Haaland (MCI)",
+      "sub": "Assist terbanyak: Bruno Fernandes (21)",
+      "tone": "neutral",
+      "quality": "VERIFIED"
+    }
+  ],
+  "season_narrative": [
+    {
+      "phase": "Agu – Nov 2025",
+      "title": "Fondasi Pertahanan & Dominasi Eropa",
+      "detail": "Satu kekalahan awal di Anfield (0–1) dibalas rekor sempurna di UCL: membantai Atlético Madrid 4–0 dan menaklukkan Bayern Munich 3–1 di Emirates.",
+      "tag": "MOMENTUM"
+    },
+    {
+      "phase": "Des 2025 – Feb 2026",
+      "title": "Ujian Rotasi & Final EFL Diamankan",
+      "detail": "Menyapu bersih 8/8 laga League Phase UCL termasuk 3–1 di kandang Inter Milan. Lolos adu penalti 8–7 atas Palace di QF dan menekuk Chelsea agregat 4–2 di SF EFL Cup.",
+      "tag": "CONGESTION"
+    },
+    {
+      "phase": "22 Mar – 19 Apr 2026",
+      "title": "29 Hari Paling Kritis Musim Ini",
+      "detail": "Rentetan 4 kekalahan yang merusak mimpi treble domestik: kalah 0–2 dari Man City (Final EFL), 1–2 dari Southampton (QF FA Cup), 1–2 dari Bournemouth (H), dan 1–2 di Etihad.",
+      "tag": "TURNING_POINT"
+    },
+    {
+      "phase": "Mei 2026",
+      "title": "Mahkota Liga & Drama Budapest",
+      "detail": "Mengunci gelar Premier League pada 19 Mei 2026 (selisih 7 poin). Di Final UCL Budapest (30 Mei), unggul cepat lewat Havertz (6'), disamakan penalti Dembélé (65'), kalah adu penalti 3–4.",
+      "tag": "CLIMAX"
+    }
+  ],
+  "english_six_comparison": [
+    { "team": "Arsenal", "epl_rank": 1, "epl_pts": 85, "ucl_rank": 1, "ucl_pts": 24, "ucl_finish": "Runner-up", "dual_tax_index": 78 },
+    { "team": "Manchester City", "epl_rank": 2, "epl_pts": 78, "ucl_rank": 8, "ucl_pts": 16, "ucl_finish": "Knockout", "dual_tax_index": 74 },
+    { "team": "Liverpool", "epl_rank": 5, "epl_pts": 60, "ucl_rank": 3, "ucl_pts": 18, "ucl_finish": "Quarter-final", "dual_tax_index": 82 },
+    { "team": "Chelsea", "epl_rank": 10, "epl_pts": 52, "ucl_rank": 6, "ucl_pts": 16, "ucl_finish": "Round of 16", "dual_tax_index": 86 },
+    { "team": "Newcastle United", "epl_rank": 12, "epl_pts": 49, "ucl_rank": 12, "ucl_pts": 14, "ucl_finish": "Play-offs", "dual_tax_index": 89 },
+    { "team": "Tottenham Hotspur", "epl_rank": 17, "epl_pts": 41, "ucl_rank": 4, "ucl_pts": 17, "ucl_finish": "Knockout", "dual_tax_index": 95 }
+  ]
+}

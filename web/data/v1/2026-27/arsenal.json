@@ -1,0 +1,100 @@
+{
+  "club": "Arsenal FC",
+  "manager": "Mikel Arteta",
+  "sporting_director": "Andrea Berta",
+  "season": "2026/27",
+  "all_competitions_summary": {
+    "played": 25,
+    "goals_for": 47,
+    "goals_against": 25,
+    "competitions_count": 5,
+    "trophies_won": 1,
+    "finals_reached": 1,
+    "key_note": "Snapshot mid-season per 20 Des 2026. Community Shield kembali diikuti Arsenal sebagai juara EPL 2025/26."
+  },
+  "competitions_tracker": [
+    {
+      "competition_id": "cs",
+      "name": "FA Community Shield",
+      "status": "CHAMPION",
+      "badge": "JUARA 🏆",
+      "record": "1M – 0S – 0K",
+      "goals": "3 – 0 (+3)",
+      "points_or_round": "Juara (3–0 vs Man City)",
+      "note": "16 Agu 2026, Principality Stadium Cardiff (Calafiori, Havertz, Ødegaard).",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "epl",
+      "name": "Premier League",
+      "status": "ACTIVE",
+      "badge": "AKTIF · #1",
+      "record": "11M – 4S – 1K",
+      "goals": "28 – 14 (+14)",
+      "points_or_round": "37 Poin (MD16)",
+      "note": "Unggul +6 poin dari Man City. Satu-satunya kekalahan: 0–3 vs Brighton (A).",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "ucl",
+      "name": "UEFA Champions League",
+      "status": "ACTIVE",
+      "badge": "AKTIF · #9",
+      "record": "3M – 2S – 1K",
+      "goals": "11 – 8 (+3)",
+      "points_or_round": "11 Poin (MD6)",
+      "note": "Sejajar poin dengan #8 Sporting CP; baru kalah 2–4 vs Real Madrid (H).",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "efl",
+      "name": "EFL Cup (Carabao Cup)",
+      "status": "ELIMINATED",
+      "badge": "GUGUR · R4",
+      "record": "1M – 1S – 0K (pen L)",
+      "goals": "5 – 3 (+2)",
+      "points_or_round": "R4 (3–5 pen Fleetwood)",
+      "note": "Menang 4–2 vs Ipswich (R3), gugur adu penalti dari tim League Two.",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "fac",
+      "name": "FA Cup",
+      "status": "ACTIVE",
+      "badge": "AKTIF · R3",
+      "record": "Belum Main",
+      "goals": "—",
+      "points_or_round": "Mulai Januari 2027",
+      "note": "Masuk di babak ketiga sesuai status klub Premier League.",
+      "data_quality": "VERIFIED"
+    }
+  ],
+  "ucl_campaign_results": [
+    { "stage": "LP MD1", "date": "2026-09-09", "opponent": "Napoli", "venue": "A", "score": "1–0", "result": "W", "scorers": "Clean sheet tandang krusial" },
+    { "stage": "LP MD2", "date": "2026-10-13", "opponent": "LOSC Lille", "venue": "H", "score": "3–0", "result": "W", "scorers": "Timber, Eze, Saka" },
+    { "stage": "LP MD3", "date": "2026-10-21", "opponent": "Bayern Munich", "venue": "A", "score": "2–2", "result": "D", "scorers": "Poin berharga di Munich" },
+    { "stage": "LP MD4", "date": "2026-11-04", "opponent": "Slavia Prague", "venue": "A", "score": "2–1", "result": "W", "scorers": "Kemenangan tandang disiplin" },
+    { "stage": "LP MD5", "date": "2026-11-24", "opponent": "Borussia Dortmund", "venue": "H", "score": "1–1", "result": "D", "scorers": "Gyökeres 9' · Beier 54'" },
+    { "stage": "LP MD6", "date": "2026-12-09", "opponent": "Real Madrid", "venue": "H", "score": "2–4", "result": "L", "scorers": "Kekalahan pertama UCL 26/27", "match_id": "ucl26-md6-ars-rma" }
+  ],
+  "domestic_cup_results": [
+    { "comp": "Shield", "round": "FINAL", "date": "2026-08-16", "opponent": "Manchester City", "venue": "N", "score": "3–0", "result": "W", "match_id": "cs26-ars-mci" },
+    { "comp": "EFL Cup", "round": "R3", "date": "2026-09-23", "opponent": "Ipswich Town", "venue": "H", "score": "4–2", "result": "W" },
+    { "comp": "EFL Cup", "round": "R4", "date": "2026-10-27", "opponent": "Fleetwood Town", "venue": "H", "score": "1–1 (3–5 pen)", "result": "L", "match_id": "efl26-r4-ars-flt" }
+  ],
+  "monthly_load_arc": [
+    { "month": "Agu", "matches": 4, "avg_rest_days": 5.8, "xg_for_per90": 2.25, "xg_against_per90": 0.61, "pts_rate": 2.67 },
+    { "month": "Sep", "matches": 5, "avg_rest_days": 4.9, "xg_for_per90": 1.82, "xg_against_per90": 1.12, "pts_rate": 2.0 },
+    { "month": "Okt", "matches": 6, "avg_rest_days": 4.2, "xg_for_per90": 2.04, "xg_against_per90": 0.85, "pts_rate": 2.2 },
+    { "month": "Nov", "matches": 6, "avg_rest_days": 4.5, "xg_for_per90": 1.91, "xg_against_per90": 0.78, "pts_rate": 2.3 },
+    { "month": "Des", "matches": 4, "avg_rest_days": 4.0, "xg_for_per90": 1.96, "xg_against_per90": 1.38, "pts_rate": 2.1 }
+  ],
+  "summer_2526_signings": [
+    { "name": "Bruno Guimarães", "from_club": "Newcastle United", "fee": "Rekrutan Utama", "pos": "MF", "impact": "Menambah progresi umpan & intensitas duel lini tengah bersama Rice–Zubimendi.", "rating": 8.0 },
+    { "name": "Ezri Konsa", "from_club": "Aston Villa", "fee": "Bek Senior EPL", "pos": "DF", "impact": "Kedalaman rotasi cepat untuk Saliba & Gabriel.", "rating": 7.6 },
+    { "name": "Piero Hincapié", "from_club": "Bayer Leverkusen", "fee": "Permanen", "pos": "DF", "impact": "Memperkuat fleksibilitas LCB/LB di blok tinggi.", "rating": 7.5 },
+    { "name": "Christos Tzolis", "from_club": "Club Brugge", "fee": "Winger", "pos": "FW", "impact": "Opsi sayap kiri pengganti Martinelli (hengkang ke Al-Hilal).", "rating": 7.3 },
+    { "name": "Illan Meslier", "from_club": "Leeds United", "fee": "GK", "impact": "Persaingan tambahan departemen kiper bersama Raya & Kepa.", "pos": "GK", "rating": 7.1 },
+    { "name": "Max Dowman", "from_club": "Akademi Hale End", "fee": "Promosi", "pos": "MF/FW", "impact": "Talenta muda breakout di laga domestik cup & rotasi EPL.", "rating": 7.2 }
+  ]
+}

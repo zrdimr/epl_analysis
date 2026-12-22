@@ -1,0 +1,112 @@
+{
+  "club": "Arsenal FC",
+  "manager": "Mikel Arteta",
+  "sporting_director": "Andrea Berta",
+  "season": "2025/26",
+  "all_competitions_summary": {
+    "played": 63,
+    "goals_for": 121,
+    "goals_against": 43,
+    "competitions_count": 4,
+    "trophies_won": 1,
+    "finals_reached": 3,
+    "key_note": "Tidak tampil di Community Shield 2025/26 (Liverpool vs Crystal Palace)."
+  },
+  "competitions_tracker": [
+    {
+      "competition_id": "epl",
+      "name": "Premier League",
+      "status": "CHAMPION",
+      "badge": "JUARA #1",
+      "record": "26M – 7S – 5K",
+      "goals": "71 – 27 (+44)",
+      "points_or_round": "85 Poin",
+      "note": "Gelar liga ke-14 & pertama sejak 2003/04. Dikunci 19 Mei 2026.",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "ucl",
+      "name": "UEFA Champions League",
+      "status": "RUNNER_UP",
+      "badge": "RUNNER-UP",
+      "record": "11M – 4S – 0K (90'/120')",
+      "goals": "30 – 7 (+23)",
+      "points_or_round": "Final (Pen 3–4 vs PSG)",
+      "note": "100% League Phase (8/8). Kalah adu penalti di Puskás Aréna Budapest.",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "efl",
+      "name": "EFL Cup (Carabao Cup)",
+      "status": "RUNNER_UP",
+      "badge": "RUNNER-UP",
+      "record": "4M – 1S – 1K",
+      "goals": "9 – 5 (+4)",
+      "points_or_round": "Final (0–2 vs Man City)",
+      "note": "Menang atas Port Vale, Brighton, Palace (pen 8-7), & Chelsea (agg 4-2).",
+      "data_quality": "VERIFIED"
+    },
+    {
+      "competition_id": "fac",
+      "name": "FA Cup",
+      "status": "ELIMINATED",
+      "badge": "GUGUR · QF",
+      "record": "3M – 0S – 1K",
+      "goals": "11 – 4 (+7)",
+      "points_or_round": "QF (1–2 vs Southampton)",
+      "note": "Menang atas Portsmouth (4–1), Wigan (4–0), Mansfield (2–1).",
+      "data_quality": "VERIFIED"
+    }
+  ],
+  "ucl_campaign_results": [
+    { "stage": "LP MD1", "date": "2025-09-16", "opponent": "Athletic Bilbao", "venue": "A", "score": "2–0", "result": "W", "scorers": "Martinelli 71', Trossard 87'" },
+    { "stage": "LP MD2", "date": "2025-10-01", "opponent": "Olympiacos", "venue": "H", "score": "2–0", "result": "W", "scorers": "Martinelli 12', Saka 90'" },
+    { "stage": "LP MD3", "date": "2025-10-21", "opponent": "Atlético Madrid", "venue": "H", "score": "4–0", "result": "W", "scorers": "Gabriel 57', Martinelli 64', Gyökeres 67', 70'", "match_id": "ucl-lp3-ars-atm" },
+    { "stage": "LP MD4", "date": "2025-11-04", "opponent": "Slavia Prague", "venue": "A", "score": "3–0", "result": "W", "scorers": "Saka 31' (p), Merino 46', 68'" },
+    { "stage": "LP MD5", "date": "2025-11-26", "opponent": "Bayern Munich", "venue": "H", "score": "3–1", "result": "W", "scorers": "Timber, Madueke, Martinelli", "match_id": "ucl-lp5-ars-bay" },
+    { "stage": "LP MD6", "date": "2025-12-10", "opponent": "Club Brugge", "venue": "A", "score": "3–0", "result": "W", "scorers": "Madueke (x2), Martinelli" },
+    { "stage": "LP MD7", "date": "2026-01-20", "opponent": "Inter Milan", "venue": "A", "score": "3–1", "result": "W", "scorers": "Gabriel Jesus (x2), Gyökeres" },
+    { "stage": "LP MD8", "date": "2026-01-28", "opponent": "Kairat Almaty", "venue": "H", "score": "3–2", "result": "W", "scorers": "Gyökeres 2', Havertz 36', Martinelli" },
+    { "stage": "R16 L1", "date": "2026-03-11", "opponent": "Bayer Leverkusen", "venue": "A", "score": "1–1", "result": "D", "scorers": "Tandam away control" },
+    { "stage": "R16 L2", "date": "2026-03-17", "opponent": "Bayer Leverkusen", "venue": "H", "score": "2–0", "result": "W", "scorers": "Aggregate 3–1" },
+    { "stage": "QF L1", "date": "2026-04-08", "opponent": "Sporting CP", "venue": "A", "score": "1–0", "result": "W", "scorers": "Edge away win" },
+    { "stage": "QF L2", "date": "2026-04-15", "opponent": "Sporting CP", "venue": "H", "score": "0–0", "result": "D", "scorers": "Aggregate 1–0" },
+    { "stage": "SF L1", "date": "2026-04-29", "opponent": "Atlético Madrid", "venue": "A", "score": "1–1", "result": "D", "scorers": "Key away draw" },
+    { "stage": "SF L2", "date": "2026-05-06", "opponent": "Atlético Madrid", "venue": "H", "score": "1–0", "result": "W", "scorers": "Aggregate 2–1" },
+    { "stage": "FINAL", "date": "2026-05-30", "opponent": "PSG", "venue": "N", "score": "1–1 (3–4 pen)", "result": "L", "scorers": "Havertz 6' · Dembélé 65' (p)", "match_id": "ucl-final-psg-ars" }
+  ],
+  "domestic_cup_results": [
+    { "comp": "EFL Cup", "round": "R3", "date": "2025-09-24", "opponent": "Port Vale", "venue": "A", "score": "2–0", "result": "W" },
+    { "comp": "EFL Cup", "round": "R4", "date": "2025-10-29", "opponent": "Brighton", "venue": "H", "score": "2–0", "result": "W" },
+    { "comp": "EFL Cup", "round": "QF", "date": "2025-12-23", "opponent": "Crystal Palace", "venue": "H", "score": "1–1 (8–7 pen)", "result": "W" },
+    { "comp": "EFL Cup", "round": "SF L1", "date": "2026-01-14", "opponent": "Chelsea", "venue": "A", "score": "3–2", "result": "W" },
+    { "comp": "EFL Cup", "round": "SF L2", "date": "2026-02-03", "opponent": "Chelsea", "venue": "H", "score": "1–0", "result": "W" },
+    { "comp": "EFL Cup", "round": "FINAL", "date": "2026-03-22", "opponent": "Manchester City", "venue": "N", "score": "0–2", "result": "L", "match_id": "efl-final-ars-mci" },
+    { "comp": "FA Cup", "round": "R3", "date": "2026-01-11", "opponent": "Portsmouth", "venue": "A", "score": "4–1", "result": "W" },
+    { "comp": "FA Cup", "round": "R4", "date": "2026-02-15", "opponent": "Wigan Athletic", "venue": "H", "score": "4–0", "result": "W" },
+    { "comp": "FA Cup", "round": "R5", "date": "2026-03-07", "opponent": "Mansfield Town", "venue": "A", "score": "2–1", "result": "W" },
+    { "comp": "FA Cup", "round": "QF", "date": "2026-04-04", "opponent": "Southampton", "venue": "A", "score": "1–2", "result": "L", "match_id": "fac-qf-sou-ars" }
+  ],
+  "monthly_load_arc": [
+    { "month": "Agu", "matches": 3, "avg_rest_days": 6.5, "xg_for_per90": 1.65, "xg_against_per90": 0.72, "pts_rate": 2.0 },
+    { "month": "Sep", "matches": 6, "avg_rest_days": 4.8, "xg_for_per90": 1.98, "xg_against_per90": 0.68, "pts_rate": 2.4 },
+    { "month": "Okt", "matches": 6, "avg_rest_days": 4.1, "xg_for_per90": 2.34, "xg_against_per90": 0.59, "pts_rate": 2.7 },
+    { "month": "Nov", "matches": 5, "avg_rest_days": 4.9, "xg_for_per90": 2.21, "xg_against_per90": 0.74, "pts_rate": 2.6 },
+    { "month": "Des", "matches": 7, "avg_rest_days": 3.5, "xg_for_per90": 1.88, "xg_against_per90": 0.91, "pts_rate": 2.1 },
+    { "month": "Jan", "matches": 9, "avg_rest_days": 3.2, "xg_for_per90": 2.05, "xg_against_per90": 1.04, "pts_rate": 2.2 },
+    { "month": "Feb", "matches": 7, "avg_rest_days": 4.4, "xg_for_per90": 2.12, "xg_against_per90": 0.63, "pts_rate": 2.5 },
+    { "month": "Mar", "matches": 7, "avg_rest_days": 3.4, "xg_for_per90": 1.62, "xg_against_per90": 0.98, "pts_rate": 1.9 },
+    { "month": "Apr", "matches": 8, "avg_rest_days": 3.1, "xg_for_per90": 1.54, "xg_against_per90": 1.18, "pts_rate": 1.6 },
+    { "month": "Mei", "matches": 5, "avg_rest_days": 5.1, "xg_for_per90": 2.08, "xg_against_per90": 0.70, "pts_rate": 2.5 }
+  ],
+  "summer_2526_signings": [
+    { "name": "Viktor Gyökeres", "from_club": "Sporting CP", "fee": "£64M", "pos": "FW", "impact": "Top skor klub 21 gol (14 EPL). Menambah ancaman transisi & kotak penalti.", "rating": 8.2 },
+    { "name": "Martín Zubimendi", "from_club": "Real Sociedad", "fee": "£60M", "pos": "MF", "impact": "Metronom lini tengah; membuka Rice sebagai box-to-box #8 perusak.", "rating": 8.4 },
+    { "name": "Eberechi Eze", "from_club": "Crystal Palace", "fee": "Rekrutan Utama", "pos": "MF/FW", "impact": "Kreativitas half-space kiri & solusi membongkar blok rendah EPL.", "rating": 7.7 },
+    { "name": "Noni Madueke", "from_club": "Chelsea", "fee": "Rekrutan Sayap", "pos": "FW", "impact": "Kedalaman rotasi Saka; brace kunci di markas Club Brugge (UCL).", "rating": 7.5 },
+    { "name": "Cristhian Mosquera", "from_club": "Valencia", "fee": "Bek Muda", "pos": "DF", "impact": "Pelapis fisik ideal Saliba-Gabriel pada jadwal 63 laga.", "rating": 7.2 },
+    { "name": "Piero Hincapié", "from_club": "Bayer Leverkusen", "fee": "Pinjam + Opsi", "pos": "DF", "impact": "Fleksibilitas LCB/LB untuk menekan transisi sayap kanan lawan.", "rating": 7.4 },
+    { "name": "Christian Nørgaard", "from_club": "Brentford", "fee": "Veteran DM", "pos": "MF", "impact": "Pengatur ritme 15 menit akhir & perlindungan keunggulan.", "rating": 7.1 },
+    { "name": "Kepa Arrizabalaga", "from_club": "Chelsea", "fee": "GK Pelapis", "pos": "GK", "impact": "Kiper berpengalaman di laga domestik cup.", "rating": 7.0 }
+  ]
+}
